@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Productivity Dashboard</h1>
+
+    <div class="container">
+
+        <!-- TO DO LIST -->
+        <div class="card">
+            <h2>To-Do List</h2>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- WATER TRACKER -->
+        <div class="card">
+            <h2>Water Intake</h2>
+            <p>Glasses consumed:</p>
+            <h3 id="waterCount">0</h3>
+            <button onclick="addWater()">Add Glass</button>
+        </div>
+
+        <!-- MOOD TRACKER + MUSIC -->
+        <div class="card">
+            <h2>Mood Tracker 🎭</h2>
+
+            <select id="moodSelect" onchange="updateMood()">
+                <option value="">Select mood</option>
+                <option value="happy">😊 Happy</option>
+                <option value="sad">😔 Sad</option>
+                <option value="stressed">😤 Stressed</option>
+                <option value="focused">🧠 Focused</option>
+            </select>
+
+            <p id="moodResult">Current mood: —</p>
+
+            <hr>
+
+            <h3>Mood-Based Music 🎧</h3>
+            <p id="songName">No song playing</p>
+            <audio id="audioPlayer" controls></audio>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
