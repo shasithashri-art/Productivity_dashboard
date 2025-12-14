@@ -1,11 +1,10 @@
-/* -------- RESET -------- */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-/* -------- BASE -------- */
+/* Base */
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
                  Inter, Arial, sans-serif;
@@ -15,7 +14,7 @@ body {
     text-align: center;
 }
 
-/* -------- TITLE -------- */
+/* Title */
 h1 {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 2.2rem;
@@ -24,7 +23,7 @@ h1 {
     letter-spacing: 0.5px;
 }
 
-/* -------- LAYOUT -------- */
+/* Layout */
 .container {
     display: flex;
     gap: 28px;
@@ -32,7 +31,7 @@ h1 {
     flex-wrap: wrap;
 }
 
-/* -------- CARDS -------- */
+/* Cards */
 .card {
     background: #ffffff;
     padding: 26px 24px;
@@ -42,7 +41,7 @@ h1 {
     text-align: center;
 }
 
-/* -------- CARD HEADINGS -------- */
+/* Card headings */
 .card h2 {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 1.35rem;
@@ -50,7 +49,7 @@ h1 {
     font-weight: 500;
 }
 
-/* -------- INPUTS -------- */
+/* Inputs */
 input,
 select {
     width: 100%;
@@ -67,7 +66,7 @@ select:focus {
     border-color: #4a6cf7;
 }
 
-/* -------- BUTTONS -------- */
+/* Buttons */
 button {
     padding: 9px 18px;
     font-size: 0.95rem;
@@ -83,7 +82,7 @@ button:hover {
     background-color: #3b5be0;
 }
 
-/* -------- LIST -------- */
+/* List */
 ul {
     list-style: none;
     margin-top: 10px;
@@ -97,21 +96,21 @@ li {
     font-size: 0.95rem;
 }
 
-/* -------- WATER COUNT -------- */
+/* Water count */
 #waterCount {
     font-size: 2rem;
     font-weight: 600;
     margin: 12px 0 16px;
 }
 
-/* -------- MOOD -------- */
+/* Mood*/
 #moodResult {
     margin-top: 12px;
     font-size: 0.95rem;
     color: #374151;
 }
 
-/* -------- MUSIC -------- */
+/* Music */
 hr {
     margin: 18px 0;
     border: none;
