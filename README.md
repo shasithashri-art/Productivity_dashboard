@@ -24,15 +24,6 @@ Productivity-Dashboard/
 - script.js
 - music/
 
-## How to Run the Project
-
-1. Clone the repository using the command:
-   git clone https://github.com/shashithashri-art/Productivity_Dashboard.git
-   
-3. Open the project folder.
-
-4. Open the file `index.html` in any modern web browser.
-
 ## Future Enhancements
 
 - Store user data using Local Storage
